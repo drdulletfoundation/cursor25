@@ -1,0 +1,17 @@
+# Node / JS
+node_modules/
+dist/
+build/
+
+# Env / secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+.vscode/
+thumbs.db
+
+# Continue / local models (optional)
+.continue/
+ollama-data/
